@@ -1,10 +1,7 @@
-
-
 # A Scalable Predictive Risk and Payment Integrity Framework for
  Preventing Improper Payments in U.S. Financial Systems
 
  Esther Makandah
-
  University of West Georgia.
 
 ### ABSTRACT
@@ -231,7 +228,7 @@ consistency versus strict transactional guarantees.
 The proposed architecture is event-driven and cloud-native, built on a substrate of microservices and
 distributed stream processing.
 
-![Figure 1: Analytical Model and System Architecture — a six-stage pipeline from real-time data ingestion through Kafka, feature engineering, a hybrid GBDT + DNN predictive scoring engine, a verify-then-pay decisioning layer, downstream actions/outputs, and a data platform & storage layer feeding back into the pipeline.](images/fig1-analytical-model-system-architecture.png)
+![Figure 1: Analytical Model and System Architecture — a six-stage pipeline from real-time data ingestion through Kafka, feature engineering, a hybrid GBDT + DNN predictive scoring engine, a verify-then-pay decisioning layer, downstream actions/outputs, and a data platform & storage layer feeding back into the pipeline.](fig1-analytical-model-system-architecture.png)
 *Figure 1. Analytical Model and System Architecture (Section 3.2).*
 
 ##### 3.2.1 Cloud-Native Microservices Design and Containerization
@@ -261,7 +258,7 @@ pipeline. A real-time vector database stores recipient “embeddings,” which a
 representations of each recipient’s profile. These embeddings allow for rapid similarity searches that can be
 used to flag synthetic identities or duplicate registrations across many federal programs.
 
-![Figure 2: AI-Driven Payment Integrity Architecture — layered view from federal data sources through a secure ingestion layer (mTLS, ABAC, Kafka), stream processing (Apache Flink), a scoring and decisioning layer with vector-database similarity search, into payment system decisioning, monitoring/alerts, and audit reporting, closed by a feedback and optimization loop.](images/fig2-ai-driven-payment-integrity-architecture.png)
+![Figure 2: AI-Driven Payment Integrity Architecture — layered view from federal data sources through a secure ingestion layer (mTLS, ABAC, Kafka), stream processing (Apache Flink), a scoring and decisioning layer with vector-database similarity search, into payment system decisioning, monitoring/alerts, and audit reporting, closed by a feedback and optimization loop.](fig2-ai-driven-payment-integrity-architecture.png)
 *Figure 2. AI-Driven Payment Integrity Architecture (Section 3.2).*
 
 ##### 3.2.4 Security Protocols and Zero-Trust Architecture Implementation
@@ -356,7 +353,7 @@ they enrich the risk profile of each transaction without slowing down the main p
 Measuring the framework's effectiveness requires metrics that go beyond simple accuracy, which is
 misleading when classes are imbalanced.
 
-**[3.5.1 Precision, Recall, and F1-Score Metrics for Predictive AccuracyA Scalable Predictive Risk and Payment Integrity Framework for …](https://drive.google.com/?usp=docs_web)**
+**[3.5.1 Precision, Recall, and F1-Score Metrics for Predictive AccuracyA Scalable Predictive Risk and Payment Integrity Framework]**
 
 The primary metric is the F1-score, which is the harmonic mean of precision and recall. A high F1 score
 simply imply that the system is accurate in the payments that it flags and comprehensive in its coverage of
@@ -400,7 +397,7 @@ produced results that were, in several respects, better than anticipated. The si
 environment generated high-velocity transaction streams that pushed both the infrastructure and the machine
 learning ensemble to their limits. What follows is a detailed account of how the system performed.
 
-**[4.1.1 Comparative Analysis with Legacy Rule-Based SystemsA Scalable Predictive Risk and Payment Integrity Framework for …](https://drive.google.com/?usp=docs_web)**
+**[4.1.1 Comparative Analysis with Legacy Rule-Based SystemsA Scalable Predictive Risk and Payment Integrity Framework]**
 
 One of the first things we wanted to establish was how much of a practical difference the predictive
 approach makes compared to the rule-based systems that most agencies currently use. Legacy systems
